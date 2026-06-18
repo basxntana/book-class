@@ -1,0 +1,13 @@
+@"
+.venv/
+__pycache__/
+*.pyc
+
+data/*.csv
+models/*.keras
+models/*.joblib
+models/book_genre_bert/
+
+reports/*.png
+reports/*.csv
+"@ | Set-Content .gitignore
